@@ -1,4 +1,4 @@
-from http.server import BaseHTTPRequestHandler, HTfrom http.server import BaseHTTPRequestHandler, HTTPServer
+
 from urllib.parse import urlparse, parse_qs, quote
 import urllib.request
 import json
